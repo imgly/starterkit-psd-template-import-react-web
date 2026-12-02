@@ -5,12 +5,7 @@ import type { Configuration } from '@cesdk/cesdk-js';
 import type { ImportMessage } from '../imgly/plugins/psd-importer';
 
 export type ProcessingStatus =
-  | 'idle'
-  | 'init'
-  | 'fetching'
-  | 'processing'
-  | 'done'
-  | 'error';
+  'idle' | 'init' | 'fetching' | 'processing' | 'done' | 'error';
 
 export interface ExampleFile {
   name: string;
