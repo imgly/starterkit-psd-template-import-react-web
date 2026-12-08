@@ -179,9 +179,7 @@ export function FileProcessingContextProvider({
   );
 
   return (
-    <FileProcessingContext.Provider value={value}>
-      {children}
-    </FileProcessingContext.Provider>
+    <FileProcessingContext value={value}>{children}</FileProcessingContext>
   );
 }
 
