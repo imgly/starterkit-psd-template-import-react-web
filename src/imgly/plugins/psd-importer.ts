@@ -113,7 +113,10 @@ export async function importPsdFile(
     });
 
     // Add Google Fonts support
-    await addGfontsAssetLibrary(engine);
+    // psd-importer 0.6.0 inlines engine types that have no AssetGrayColor, so it rejects this engine.
+    // TODO: remove the cast once psd-importer 0.7.0 is on npm.
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    await addGfontsAssetLibrary(engine as any);
 
     // Convert Blob to ArrayBuffer
     const blobBuffer = await file.arrayBuffer();
